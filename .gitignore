@@ -11,11 +11,4 @@ indexed_files.json
 test_ctree.json
 test_tree.json
 
-# Generated outputs
-output/
-*_output.pdf
-
-# Input/test document corpora (large/local)
-pdfs/
-pdfs_quick/
-my_pdfs/
+# PDF inputs/outputs are intentionally versioned for reference sharing.
