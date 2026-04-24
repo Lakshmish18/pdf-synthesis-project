@@ -1,0 +1,21 @@
+.env
+__pycache__/
+*.pyc
+
+# Runtime/index artifacts
+chroma_db/
+trees/
+logs/
+chunks.jsonl
+indexed_files.json
+test_ctree.json
+test_tree.json
+
+# Generated outputs
+output/
+*_output.pdf
+
+# Input/test document corpora (large/local)
+pdfs/
+pdfs_quick/
+my_pdfs/

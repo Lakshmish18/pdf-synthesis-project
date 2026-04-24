@@ -1,0 +1,11 @@
+chromadb
+pymupdf
+openai
+reportlab
+fastapi
+uvicorn
+python-dotenv
+litellm
+PyPDF2
+pyyaml
+anthropic
