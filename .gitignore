@@ -1,6 +1,9 @@
 .env
+.venv/
+venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # Runtime/index artifacts
 chroma_db/
@@ -11,4 +14,9 @@ indexed_files.json
 test_ctree.json
 test_tree.json
 
-# PDF inputs/outputs are intentionally versioned for reference sharing.
+# Generated synthesis outputs
+output/
+*_output.pdf
+*.log
+
+# PDF source corpora under pdfs/ and pdfs_quick/ are intentionally versioned for demos/tests.
